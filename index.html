@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3182f6">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="AI빌더스랩(AI Builders Lab) 회원사 기업 소개. 대표 이철민. 비전공자를 위한 AI 실습 교육, 동탄 오프라인 빌더 커뮤니티.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI빌더스랩 · 회원사 기업 소개">
+  <meta property="og:description" content="배우고, 나누고, 성장한다. 비전공자를 위한 AI 실습 교육 · 동탄 오프라인 빌더 커뮤니티.">
+  <meta property="og:image" content="https://aihubos.github.io/aibuilderslab-profile/assets/ai-builders-lab-logo-transparent.png">
+  <meta property="og:locale" content="ko_KR">
+  <title>AI빌더스랩 · 회원사 기업 소개</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <style>
+    :root{
+      --blue:#3182f6; --blue-deep:#1b64da; --blue-tint:#e8f3ff;
+      --ink:#191f28; --gray-800:#333d4b; --gray-700:#4e5968; --gray-600:#6b7684;
+      --gray-500:#8b95a1; --gray-400:#b0b8c1; --gray-300:#d1d6db; --gray-200:#e5e8eb;
+      --gray-100:#f2f4f6; --canvas:#f7f8fa; --white:#fff;
+      --radius:20px; --shadow:0 4px 24px rgba(25,31,40,.06);
+      --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Segoe UI",sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body{
+      margin:0; background:var(--canvas); color:var(--ink);
+      font-family:var(--font); font-weight:500;
+      line-height:1.65; letter-spacing:-.024em; word-break:keep-all;
+      -webkit-font-smoothing:antialiased;
+    }
+    a{color:var(--blue-deep); text-decoration:none}
+    a:hover{text-decoration:underline; text-underline-offset:3px}
+    a:focus-visible, .btn:focus-visible{outline:3px solid #83b4ff; outline-offset:3px}
+    img{max-width:100%; height:auto; display:block}
+    .wrap{width:min(680px, calc(100% - 32px)); margin:0 auto; padding:20px 0 64px}
+    header.top{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:12px; padding:8px 0 20px;
+    }
+    .eyebrow{
+      font-size:13px; font-weight:650; color:var(--gray-600);
+      letter-spacing:-.02em;
+    }
+    .hero{
+      background:var(--white); border-radius:28px;
+      padding:32px 24px 28px; box-shadow:var(--shadow);
+      text-align:center;
+    }
+    .logo{
+      width:min(280px, 78%); margin:0 auto 18px;
+    }
+    .hero h1{
+      margin:0 0 8px; font-size:clamp(26px, 7vw, 34px);
+      font-weight:780; letter-spacing:-.04em; line-height:1.25;
+    }
+    .hero .aka{margin:0 0 16px; color:var(--gray-600); font-size:15px; font-weight:560}
+    .slogan{
+      display:inline-block; margin:0 0 14px;
+      background:var(--blue-tint); color:var(--blue-deep);
+      font-weight:720; font-size:15px; letter-spacing:-.03em;
+      padding:7px 14px; border-radius:999px;
+    }
+    .one-liner{margin:0; color:var(--gray-800); font-size:16px; line-height:1.6}
+    .section{margin-top:18px}
+    .card{
+      background:var(--white); border-radius:var(--radius);
+      padding:22px 22px 20px; box-shadow:var(--shadow);
+    }
+    .card + .card{margin-top:12px}
+    .label{
+      display:flex; align-items:center; gap:8px;
+      margin:0 0 10px; color:var(--gray-500);
+      font-size:12px; font-weight:700; letter-spacing:.02em;
+    }
+    .num{
+      display:inline-flex; align-items:center; justify-content:center;
+      width:22px; height:22px; border-radius:7px;
+      background:var(--blue-tint); color:var(--blue-deep);
+      font-size:11px; font-weight:760;
+    }
+    .card h2{
+      margin:0; font-size:13px; font-weight:700;
+      color:var(--gray-600); letter-spacing:-.01em;
+    }
+    .value{margin:0; font-size:17px; font-weight:680; letter-spacing:-.03em; color:var(--ink)}
+    .value.sub{margin-top:4px; font-size:15px; font-weight:550; color:var(--gray-700)}
+    ul.list{margin:4px 0 0; padding:0; list-style:none}
+    ul.list li{
+      position:relative; padding:9px 0 9px 16px;
+      border-top:1px solid var(--gray-100);
+      font-size:15.5px; color:var(--gray-800); font-weight:540;
+    }
+    ul.list li:first-child{border-top:0}
+    ul.list li::before{
+      content:""; position:absolute; left:0; top:18px;
+      width:6px; height:6px; border-radius:50%; background:var(--blue);
+    }
+    .quote{
+      margin:0; font-size:16.5px; font-weight:580; line-height:1.7;
+      color:var(--ink);
+    }
+    .contacts{display:flex; flex-direction:column; gap:10px; margin-top:4px}
+    .btn{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:10px; padding:14px 16px; border-radius:14px;
+      background:var(--gray-100); color:var(--ink);
+      font-weight:680; font-size:15px; letter-spacing:-.03em;
+      text-decoration:none;
+    }
+    .btn:hover{background:var(--blue-tint); text-decoration:none; color:var(--blue-deep)}
+    .btn.primary{background:var(--blue); color:#fff}
+    .btn.primary:hover{background:var(--blue-deep); color:#fff}
+    .btn small{font-weight:540; color:var(--gray-600); font-size:12.5px}
+    .btn.primary small{color:rgba(255,255,255,.82)}
+    .arrow{font-size:14px; opacity:.7}
+    .note{margin:10px 0 0; font-size:13px; color:var(--gray-500); font-weight:500}
+    footer{
+      margin-top:28px; text-align:center;
+      font-size:12.5px; color:var(--gray-500); line-height:1.6;
+    }
+    footer a{color:var(--gray-600)}
+    @media (min-width:640px){
+      .wrap{width:min(720px, calc(100% - 48px)); padding-top:32px}
+      .hero{padding:40px 40px 32px}
+      .card{padding:24px 28px}
+      .contacts{display:grid; grid-template-columns:1fr 1fr}
+      .contacts .btn.primary{grid-column:1 / -1}
+    }
+    @media print{
+      body{background:#fff}
+      .wrap{width:100%; padding:0}
+      .card, .hero{box-shadow:none; border:1px solid var(--gray-200); break-inside:avoid}
+      .btn{border:1px solid var(--gray-200)}
+      .btn.primary{background:#fff; color:var(--ink); border-color:var(--gray-300)}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <p class="eyebrow">회원사 기업 소개</p>
+    </header>
+
+    <section class="hero">
+      <picture>
+        <source type="image/webp" srcset="assets/ai-builders-lab-logo-transparent.webp">
+        <img class="logo" src="assets/ai-builders-lab-logo-transparent.png" width="1200" height="400" alt="AI Builders Lab 로고">
+      </picture>
+      <h1>AI빌더스랩</h1>
+      <p class="aka">AI 빌더스 랩 · AI Builders Lab</p>
+      <p class="slogan">배우고, 나누고, 성장한다</p>
+      <p class="one-liner">비전공자를 위한 AI 실습 교육.<br>AI를 쓰는 사람에서, AI로 만드는 사람으로.</p>
+    </section>
+
+    <div class="section">
+      <article class="card">
+        <div class="label"><span class="num">1</span><h2>기업명</h2></div>
+        <p class="value">AI빌더스랩 (AI Builders Lab)</p>
+        <p class="value sub">공식 표기: AI 빌더스 랩 · AI 빌더스랩</p>
+      </article>
+
+      <article class="card">
+        <div class="label"><span class="num">2</span><h2>대표자 성함</h2></div>
+        <p class="value">이철민 (Jeremy Lee)</p>
+      </article>
+
+      <article class="card">
+        <div class="label"><span class="num">3</span><h2>소재지 (주소)</h2></div>
+        <p class="value">경기도 화성시 동탄구 동탄영천로 150</p>
+        <p class="value sub">우편번호 18462</p>
+      </article>
+
+      <article class="card">
+        <div class="label"><span class="num">4</span><h2>사업장 (건물명 · 호수)</h2></div>
+        <p class="value">현대실리콘앨리 동탄 B동 1529호</p>
+      </article>
+
+      <article class="card">
+        <div class="label"><span class="num">5</span><h2>업종 / 한 줄 소개</h2></div>
+        <p class="value">비전공자를 위한 AI 실습 교육</p>
+        <p class="value sub">AI를 쓰는 사람에서, AI로 만드는 사람으로.</p>
+      </article>
+
+      <article class="card">
+        <div class="label"><span class="num">6</span><h2>대표 주요 이력 · 전문 분야</h2></div>
+        <ul class="list">
+          <li>당근마켓에서 무료·유료 AI 강의 100회 이상 진행</li>
+          <li>동탄 AI 오프라인 모임 운영 (빌더 약 150명)</li>
+          <li>비전공 AI 교육자. AI 에이전트(Hermes, OpenClaw 등) 설치·활용, 바이브코딩으로 아이디어를 제품화</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="label"><span class="num">7</span><h2>주요 사업 · 서비스</h2></div>
+        <ul class="list">
+          <li>AI 실습 교육 (무료 설치반 + 정규 4회 과정: Aside·Grok Bot으로 일정·메일 브리핑, 블로그·SNS, LLM Wiki·홈페이지, 캐릭터 시트·쇼츠·롱폼, 대시보드)</li>
+          <li>Hermes·LLM Wiki 기본 설치 교육과 1:1 맞춤 교육</li>
+          <li>동탄 당근 오프라인 AI 모임</li>
+          <li>바이브코딩으로 홈페이지·앱을 직접 만드는 실습</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="label"><span class="num">8</span><h2>이런 기업과 함께하면 좋아요</h2></div>
+        <ul class="list">
+          <li>임직원에게 AI 실무를 직접 익히게 하고 싶은 중소기업·스타트업</li>
+          <li>코딩 전공자가 많지 않아도, 결과물을 내 손으로 만들고 싶은 팀</li>
+          <li>동탄·화성에서 오프라인 교육·커뮤니티와 연계하고 싶은 기업</li>
+          <li>콘텐츠·마케팅 팀이 AI로 글·영상·홈페이지를 만들고 싶은 곳</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="label"><span class="num">9</span><h2>회원사께 드리는 한마디</h2></div>
+        <p class="quote">설명만 듣고 끝나는 수업이 아니라, 내 노트북에서 첫 결과물까지 같이 만듭니다. 회원사분들과도 배움을 나누고, 함께 성장하고 싶습니다.</p>
+      </article>
+
+      <article class="card">
+        <div class="label"><span class="num">10</span><h2>문의처</h2></div>
+        <div class="contacts">
+          <a class="btn primary" href="https://aibuilderslab.kr/" target="_blank" rel="noopener noreferrer">
+            <span>홈페이지 <small>aibuilderslab.kr</small></span>
+            <span class="arrow">↗</span>
+          </a>
+          <a class="btn" href="https://open.kakao.com/me/aibuilderslab" target="_blank" rel="noopener noreferrer">
+            <span>카카오 문의 <small>open.kakao.com/me/aibuilderslab</small></span>
+            <span class="arrow">↗</span>
+          </a>
+          <a class="btn" href="https://www.youtube.com/@AIBuildersLabKR" target="_blank" rel="noopener noreferrer">
+            <span>YouTube <small>@AIBuildersLabKR</small></span>
+            <span class="arrow">↗</span>
+          </a>
+        </div>
+        <p class="note">휴대폰과 이메일은 이 페이지에 공개하지 않습니다. 문의는 홈페이지 또는 카카오로 부탁드립니다.</p>
+      </article>
+
+      <article class="card">
+        <div class="label"><span class="num">11</span><h2>기업 슬로건</h2></div>
+        <p class="value">배우고, 나누고, 성장한다</p>
+      </article>
+
+      <article class="card">
+        <div class="label"><span class="num">12</span><h2>로고 · 사진</h2></div>
+        <picture>
+          <source type="image/webp" srcset="assets/ai-builders-lab-logo-transparent.webp">
+          <img src="assets/ai-builders-lab-logo-transparent.png" width="1200" height="400" alt="AI Builders Lab 로고">
+        </picture>
+      </article>
+    </div>
+
+    <footer>
+      <p>AI빌더스랩 · 경기도 화성시 동탄구 동탄영천로 150, B동 1529호<br>
+      <a href="https://aibuilderslab.kr/" target="_blank" rel="noopener noreferrer">aibuilderslab.kr</a></p>
+    </footer>
+  </div>
+</body>
+</html>
